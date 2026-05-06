@@ -4,7 +4,7 @@ $excelFiles = @("F:\Pars Royal\Data\ParsRoyal Excel\Sp&Exe.xlsx",
 $firefoxPath = "C:\Program Files\Mozilla Firefox\firefox.exe"                 #FireFox
 $targetUrl = "https://srv-hconn.parsroyal.net/portal/webclient/index.html#/"  #ParsRoyal
 $folderPath = "F:\Pars Royal\Data\Last exe"                                   #Folder Exe
-$kerioPath = "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Kerio\VPN Client\Kerio Control VPN Client.lnk"                                     #Kerio
+$kerioPath = "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Kerio\VPN Client\Kerio Control VPN Client.lnk"    #Kerio
 
 #Write
 Write-Host "Excels"
